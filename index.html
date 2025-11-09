@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Loja Online</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 1.8em;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(to right, #007bff, #00a8ff);
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 40px 20px;
+        }
+
+        .product {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 250px;
+            text-align: center;
+            padding: 20px;
+            transition: 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .product h3 {
+            margin: 15px 0 10px;
+        }
+
+        .product p {
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+
+        .buy-btn {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .buy-btn:hover {
+            background: #0056b3;
+        }
+
+        .contact {
+            padding: 50px 20px;
+            background: #f1f1f1;
+            text-align: center;
+        }
+
+        .contact h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .contact input, .contact textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .contact button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Minha Loja Online</h1>
+        <nav>
+            <a href="#produtos">Produtos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Bem-vindo à Melhor Loja da Internet!</h2>
+        <p>Os melhores produtos com os melhores preços.</p>
+    </section>
+
+    <section id="produtos" class="products">
+        <div class="product">
+            <img src="applewatch.webp" alt="Produto 1">
+            <h3>Produto 1</h3>
+            <p>R$ 99,90</p>
+            <button class="buy-btn">Comprar</button>
+        </div>
+
+        <div class="product">
+            <img src="aipods.webp" alt="Produto 2">
+            <h3>Produto 2</h3>
+            <p>R$ 149,90</p>
+            <button class="buy-btn">Comprar</button>
+        </div>
+
+        <div class="product">
+            <img src="iphone.webp" alt="Produto 3">
+            <h3>Produto 3</h3>
+            <p>R$ 79,90</p>
+            <button class="buy-btn">Comprar</button>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <h2>Entre em Contato</h2>
+        <form>
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <textarea rows="4" placeholder="Sua mensagem"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Minha Loja Online — Todos os direitos reservados.</p>
+    </footer>
+
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+    <input type="hidden" name="cmd" value="_xclick">
+    <input type="hidden" name="business" value="SEU_EMAIL_PAYPAL">
+    <input type="hidden" name="item_name" value="Produto 1">
+    <input type="hidden" name="amount" value="99.90">
+    <input type="hidden" name="currency_code" value="BRL">
+    <button type="submit" class="buy-btn">Pagar com PayPal</button>
+</form>
+
+<section id="produtos" class="products">
+    <div class="product">
+        <img src="https://via.placeholder.com/250x200" alt="Produto 1">
+        <h3>Produto 1</h3>
+        <p>R$ 99,90</p>
+        <a href="https://wa.me/5511999999999?text=Olá,%20gostaria%20de%20comprar%20o%20Produto%201" target="_blank">
+            <button class="buy-btn">WhatsApp</button>
+        </a>
+        <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+            <input type="hidden" name="cmd" value="_xclick">
+            <input type="hidden" name="business" value="SEU_EMAIL_PAYPAL">
+            <input type="hidden" name="item_name" value="Produto 1">
+            <input type="hidden" name="amount" value="99.90">
+            <input type="hidden" name="currency_code" value="BRL">
+            <button type="submit" class="buy-btn">PayPal</button>
+        </form>
+    </div>
+
+    <div class="product">
+        <img src="" alt="Produto 2">
+        <h3>Produto 2</h3>
+        <p>R$ 149,90</p>
+        <a href="https://wa.me/5535991162387?text=Olá,%20gostaria%20de%20comprar%20o%20Produto%202" target="_blank">
+            <button class="buy-btn">WhatsApp</button>
+        </a>
+        <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+            <input type="hidden" name="cmd" value="_xclick">
+            <input type="hidden" name="business" value="SEU_EMAIL_PAYPAL">
+            <input type="hidden" name="item_name" value="Produto 2">
+            <input type="hidden" name="amount" value="149.90">
+            <input type="hidden" name="currency_code" value="BRL">
+            <button type="submit" class="buy-btn">PayPal</button>
+        </form>
+    </div>
+</section>
+
+
+</body>
+</html>
